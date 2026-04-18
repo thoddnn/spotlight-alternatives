@@ -31,6 +31,7 @@ This page collects popular Spotlight alternatives for macOS, from simple file se
 - [Sol](https://sol.ospfranco.com) – Lightweight launcher focused on speed.  
 - [Cling](https://lowtechguys.com/cling) – Open-source launcher by [@alinpanaitiu](https://github.com/alinpanaitiu).  
 - [LeaderKey](https://github.com/mikker/LeaderKey.app) – Minimal launcher for running commands with leader key bindings.  
+- [SnapHotkey](https://snaphotkey.com) – Direct hotkey-to-app mapping for macOS. Press a keyboard shortcut to jump instantly to a specific app — no cycling, no search. Supports Left/Right modifier key distinction for double the shortcut space.  
 
 ---
 
@@ -44,3 +45,4 @@ This page collects popular Spotlight alternatives for macOS, from simple file se
 ## Contributing
 
 If you know of another tool or want to suggest an edit, feel free to open an issue or submit a pull request.  
+
