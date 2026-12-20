@@ -31,6 +31,7 @@ This page collects popular Spotlight alternatives for macOS, from simple file se
 - [Sol](https://sol.ospfranco.com) – Lightweight launcher focused on speed.  
 - [Cling](https://lowtechguys.com/cling) – Open-source launcher by [@alinpanaitiu](https://github.com/alinpanaitiu).  
 - [LeaderKey](https://github.com/mikker/LeaderKey.app) – Minimal launcher for running commands with leader key bindings.  
+- [ReMynd](https://remyndai.com) – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
