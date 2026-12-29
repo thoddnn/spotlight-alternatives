@@ -15,6 +15,7 @@ This page collects popular Spotlight alternatives for macOS, from simple file se
 - [HoudahSpot](https://www.houdah.com/houdahSpot/) – Advanced search UI on top of Spotlight’s index. Supports custom filters and saved searches.  
 - [DocFetcher](https://docfetcher.sourceforge.io/en/index.html) – Open-source desktop search application. Builds its own indexes for text-based content.  
 - [Local Know](https://apps.apple.com/app/id6751100234) – Semantic local search for documents.  
+- [Omni](https://hanxiao.io/omni/) – Free, open-source semantic search for documents, code, scans, photos, audio and video, with the model and index kept on your Mac.  
  
 ---
 
